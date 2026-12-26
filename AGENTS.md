@@ -7,6 +7,7 @@
 ## 前提
 
 - 小学生も読む資料なので、専門用語には短い説明を添えます。
+- 会場は佐賀市市民活動プラザの702会議室（定員12人程度、予定）で、予選と本戦を同じ部屋で順に行います。
 - 完成画面は、企画スライドの「対戦映像イメージ」を基準にします。
 - 映像の切り替え機は ATEM Mini Pro（W-APS-14）です。
 
@@ -30,7 +31,9 @@
 ## 主なファイル
 
 - `docs/streaming/architecture.md`: 配信構成と未定の項目
+- `docs/operations/venue.md`: 会場の情報、部屋の使い方、会場に確認すること
 - `docs/operations/roles.md`: 役割、控え、交代、スタッフが選手として出る場合の対応
 - `docs/operations/timetable.md`: 前日・当日の段取り
+- `docs/operations/equipment.md`: 備品台帳。持ち主は名前ではなく「運営A」などの記号で書く
 - `docs/operations/contingency.md`: トラブル時の代替手段
 - `docs/streaming/images/`: 図（`.drawio` と `.svg`）
