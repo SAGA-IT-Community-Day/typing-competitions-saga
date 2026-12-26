@@ -11,3 +11,9 @@
 - [トラブル時の代替手段（案）](docs/operations/contingency.md)
 
 AI エージェントへの指示は [AGENTS.md](AGENTS.md) にまとめています。
+
+図や運営資料の作り方は、スキルにまとめています。エージェントには「図を直して」「タイムテーブルを作って」のように頼めば使われます。人が読む手順書としても使えます。
+
+- [図の作り方](.agents/skills/event-diagram/SKILL.md)
+- [運営資料の作り方](.agents/skills/event-operations/SKILL.md)
+- [Cacoo への載せ方](.agents/skills/cacoo-share/SKILL.md)
