@@ -19,7 +19,7 @@
 | --- | --- |
 | 図を作る、直す、書き出す | `.agents/skills/event-diagram/SKILL.md` |
 | 役割、タイムテーブル、備品、会場、申し送り、代替手段を作る、直す | `.agents/skills/event-operations/SKILL.md` |
-| Cacoo に載せる、更新する | `.agents/skills/cacoo-share/SKILL.md` |
+| Cacoo に載せる、更新する、Cacoo の変更を取り込む | `.agents/skills/cacoo-share/SKILL.md` |
 
 スキルの正本は `.agents/skills/` です。`.claude/skills/` と `.kiro/skills/` には、正本へのリンク（シンボリックリンク）だけを置いています。写しを作らず、正本だけを編集してください。スキルを増やしたら、両方にリンクを足し、上の表にも書きます。作業で新しい注意点が分かったら、該当するスキルに書き足します。
 
@@ -40,6 +40,7 @@
 - GitHub や Backlog を見られない人のために、Cacoo の「2027-タイピングコンテスト」に課題のカンバンと図を載せています。課題の進み具合は Cacoo が正です。
 - 図の元データはこのリポジトリの `.drawio` です。図を直したら、SVG を Cacoo にも取り込み直します。
 - 役割、タイムテーブル、備品台帳は、`docs/operations/` の Markdown が正です。内容を変えたら `docs/operations/images/` の図も直し、Cacoo に取り込み直します。
+- GitHub を使わない人は Cacoo に直接書き込みます。Cacoo や `docs/operations/` を更新する前に、Cacoo の変更を確かめて取り込みます。手順は `cacoo-share` スキルにあります。
 - Cacoo の公開リンクとパスワードは、このリポジトリに書きません。
 
 ## 載せないもの
