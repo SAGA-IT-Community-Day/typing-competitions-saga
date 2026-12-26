@@ -45,4 +45,4 @@
 - `docs/operations/equipment.md`: 備品台帳。持ち主は名前ではなく「運営A」などの記号で書く
 - `docs/operations/contingency.md`: トラブル時の代替手段
 - `docs/streaming/images/`: 図（`.drawio` と `.svg`）
-- `docs/operations/images/`: 役割、当日のタイムテーブル、備品台帳を1枚にまとめた Cacoo 用の図（`.drawio` と `.svg`）
+- `docs/operations/images/`: 役割、当日のタイムテーブル、備品台帳を1枚にまとめた Cacoo 用の図と、702の配置図（`.drawio` と `.svg`）
