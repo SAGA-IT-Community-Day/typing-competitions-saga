@@ -27,6 +27,7 @@
 
 - GitHub や Backlog を見られない人のために、Cacoo の「2027-タイピングコンテスト」に課題のカンバンと図を載せています。課題の進み具合は Cacoo が正です。
 - 図の元データはこのリポジトリの `.drawio` です。図を直したら、SVG を Cacoo にも取り込み直します。
+- 役割、タイムテーブル、備品台帳は、`docs/operations/` の Markdown が正です。内容を変えたら `docs/operations/images/` の図も直し、Cacoo に取り込み直します。
 - Cacoo の公開リンクとパスワードは、このリポジトリに書きません。
 
 ## 載せないもの
@@ -44,3 +45,4 @@
 - `docs/operations/equipment.md`: 備品台帳。持ち主は名前ではなく「運営A」などの記号で書く
 - `docs/operations/contingency.md`: トラブル時の代替手段
 - `docs/streaming/images/`: 図（`.drawio` と `.svg`）
+- `docs/operations/images/`: 役割、当日のタイムテーブル、備品台帳を1枚にまとめた Cacoo 用の図（`.drawio` と `.svg`）
