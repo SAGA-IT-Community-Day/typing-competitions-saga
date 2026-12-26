@@ -31,6 +31,7 @@
 ## 主なファイル
 
 - `docs/streaming/architecture.md`: 配信構成と未定の項目
+- `docs/operations/handover.md`: 会場とやり取りする人への申し送り事項と、その結果
 - `docs/operations/venue.md`: 会場の情報、部屋の使い方、会場に確認すること
 - `docs/operations/roles.md`: 役割、控え、交代、スタッフが選手として出る場合の対応
 - `docs/operations/timetable.md`: 前日・当日の段取り
